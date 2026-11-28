@@ -55,6 +55,29 @@ documentation, use isolated environments and separate reviewable changes,
 and not depend on continuing access to a particular hosted agent service.
 No new tasks or deployments are authorized by this review.
 
+## 2026-11-28 desktop concepts — parked, not activation
+
+- [Graphite Software Center](ideas/graphite-software-center/README.md): unified
+  inventory for RPM, Flatpak and explicitly registered applications; automatic
+  version checks and notifications, never automatic update transactions.
+  Driver downgrade, version locks and transaction safety are later gated work.
+  Evaluate existing tools before building a new frontend.
+- **Graphite Settings:** consider Windows 10/11-inspired categories, searchable
+  sidebar and cards using existing KDE configuration modules where feasible.
+  The [Fedora design standard](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/design/FEDORA-GRAPHITE-DESIGN-SYSTEM.md)
+  remains the design owner; proposed direction and motion rules are recorded
+  in [Fedora Draft PR #76](https://github.com/wojko6/fedora-workstation-setup/pull/76).
+  Fedora first; LiberNT only a possible later portability target.
+- **Sets-style grouping:** retain the historical [Universal Tabs concept](ideas/gnome-universal-tabs/README.md).
+  Evaluate [Window Groups](https://github.com/eugene-lesnov/kwin-window-groups)
+  and [HyprKwin](https://github.com/DGBooth/HyprKwin) on KDE before considering
+  custom implementation. No installation or runtime validation yet; internal
+  KWin API compatibility is a risk.
+
+These entries do not change the execution queue, authorize installation or
+open additional implementation projects. Prefer research and bounded tests
+before using coding-agent resources.
+
 ## Now / finish before opening more work
 
 ### 1. LAN / Wi-Fi Performance & Latency Benchmark Lab
