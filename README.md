@@ -96,6 +96,7 @@ all remaining concepts in parallel.
 | [Fedora Upgrade Readiness Engine](ideas/fedora-upgrade-readiness-engine/README.md) | Concept / future automation layer | Reusable readiness automation after the active Fedora major-upgrade workflow is stable; current execution remains in the Fedora workstation roadmap. |
 | [Btrfs Safe Change & Rollback](ideas/btrfs-safe-change-rollback/README.md) | Concept | Guarded snapshot/change/verify/rollback workflow for risky system changes. |
 | [Disaster Recovery Drill Automation](ideas/disaster-recovery-drill-automation/README.md) | Concept / future automation layer | Automate repeatable disposable-environment recovery drills after the active Fedora recovery workflow is stable. |
+| [Graphite Software Center](ideas/graphite-software-center/README.md) | Concept / parked | Unified installed-version inventory, metadata-only update monitoring, and later explicitly approved version management and driver downgrade. |
 | [Workstation Health Dashboard](ideas/workstation-health-dashboard/README.md) | Concept | Evidence-backed summary of workstation health and maintenance state. |
 | [Fedora Localization Audit & Repair Engine](ideas/fedora-localization-audit-repair-engine/README.md) | Concept | Reusable localization scan, repair, install and verification pipeline. |
 | [Reproducible KDE Wayland Session](ideas/reproducible-kde-wayland-session/README.md) | Operating KDE pilot / reproducibility still pending | Architecture notes for optional KDE coexistence; current planning and acceptance remain in the Fedora workstation project. |
