@@ -9,6 +9,131 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-01 idea capture — AI, GPU research and recovery (not activation)
+
+Five research directions from the December 1 discussions. These are additions
+to the incubator, not five new implementation projects. Preserve the November
+30 delivery priorities and the one-or-two-heavy-project limit. No new spending,
+system changes, downloads, driver installation or production promotion are
+authorized here.
+
+### 1. Graphite Desktop Agent — supervised local AI (resume earlier work)
+
+- **Status:** proposed continuation of an existing local prototype; deployment HOLD.
+- **Background:** the [November 3–5 supervised GUI boundary](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/blob/main/docs/design/local-qwen-supervised-gui-2026-11-03.md)
+  documents the Qwen 4B prototype, through v0.12.29. The local GUI source is not
+  published there. Its limited executor and the separate C.63/C.64 research
+  agent have distinct authority boundaries.
+- **MVP:** recover and audit the existing local source; add a replaceable
+  Bonsai backend; compare it with Qwen using identical synthetic tasks.
+  A deterministic task router validates typed tool calls, applies allowlists,
+  checks scope and obtains single-use operator consent for bounded mutations.
+  Verify results independently and retain an audit trail. Treat model output,
+  logs, screenshots and file contents as untrusted.
+- **Later research:** optional image-input support using a compatible vision
+  projector, if available for the pinned model/runtime; qualify memory,
+  visual grounding and UI accuracy independently. Prefer application APIs,
+  D-Bus and accessibility interfaces (AT-SPI) over coordinate-based clicks;
+  evaluate Wayland portals and consent in a disposable session. Integrate
+  with Finder/OpenXplorer and other Graphite applications only after adapter
+  qualification. Keep cloud transfer opt-in; no unrestricted shell, sudo,
+  router operations or input injection.
+- **Promotion gate:** source provenance, baseline parity, adversarial tests
+  of tool and approval boundaries, repeatable task success, safe rejection
+  of unauthorized requests and explicit review. No authority expansion now.
+
+### 2. Graphite Agent Benchmark — reusable local-model qualification
+
+- **Status:** concept; existing BONSAI LAB evidence is a starting point,
+  not a production or broad quality certification.
+- **Candidate:** [Ternary Bonsai 2.5 27B GGUF](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF)
+  on the existing single-GPU laptop; retain Qwen 4B as a smaller comparison.
+  December 1 operator-reported benchmark: 15/15 execution and simple sanity
+  checks, 12/15 cgroup peak samples, 8K configured context; Q8 KV cache is a
+  provisional working candidate, Q4 KV cache a long-context candidate.
+  Host swap changed after round two; same-environment reproducibility is
+  partial. GPU offload differs by cache mode and host file cache is not
+  independently controlled. No general agent-quality conclusion follows.
+- **MVP:** complete comparable repeated measurements and assess F16/Q8/Q4
+  cache quality. Freeze fixtures, environment, seed, tool and time budgets;
+  use independent hidden tests, exact diffs and failure classifications.
+  Proposed GA.01–GA.10: logic fix, compile fix, function implementation,
+  regression tests, multi-file edit, log diagnosis, behavior-preserving
+  refactor, code-grounded documentation, small GUI task, multi-step repair.
+  Compare correct completion, unauthorized actions, retries, latency and
+  resource pressure, not token rate alone.
+- **Later:** Claude Code and OpenCode adapters under identical permissions;
+  Graphite Task Router with interchangeable backends, bounded retries and
+  explicit consent for cloud transfer. Test 16K/32K context, MTP and GDN
+  optimizations separately; no assumed support or speedup.
+- **Promotion gate:** reproducible evidence, task-specific quality thresholds,
+  isolation and failure containment. Keep operational evidence in the
+  implementation lab; publish only sanitized summaries.
+
+### 3. Graphite Dubbing Studio — local translation review
+
+- **Status:** extension concept, not a new project or accepted pipeline.
+- **MVP:** compare TranslateGemma 4B alone, TranslateGemma plus Qwen review,
+  TranslateGemma plus Bonsai review, and Bonsai alone on the same permitted
+  fixtures. Evaluate Polish fluency, meaning preservation, terminology,
+  segment identifiers, timing constraints and hallucinated additions;
+  use human acceptance before TTS or export.
+- **Resource boundary:** schedule inference sequentially on the shared GPU;
+  preserve original translation and reviewed revisions. Do not overwrite
+  accepted segments or change the production pipeline for this experiment.
+- **Promotion gate:** measurable improvement on independently reviewed
+  examples, stable schema/segment mapping, bounded memory and latency, and
+  reproducible rollback to the existing pipeline.
+
+### 4. NVDRIVER LAB — alternative NVIDIA kernel driver
+
+- **Status:** parked / upstream research watch; no host installation.
+- **Candidate:** [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver),
+  a Rust kernel-driver project. As reviewed December 1, the README reports
+  physical Volta/V100 tests and offline validation for Ampere and other
+  non-Volta architectures; the advertised V100 memory-clock/throughput gains
+  are not evidence of equivalent RTX 3060 Laptop gains. Recheck upstream
+  claims, issues and compatibility before any future trial.
+- **MVP:** read-only source, provenance, licensing, ABI, firmware and
+  security review; later isolated build and test-suite evaluation if
+  separately authorized. Check kernel and userspace compatibility, hybrid
+  graphics, KDE Wayland, power/thermal behavior, suspend/resume and CUDA.
+  P2P unlocks have limited relevance to a single GPU; no increase in physical
+  VRAM is implied.
+- **Future experimental gate:** independent evidence for physical Ampere
+  support, a verified recovery drill including boot/EFI, and a separately
+  approved disposable environment with suitable GPU access. Compare
+  identical Bonsai workloads against stock NVIDIA; include NVENC/NVDEC
+  and desktop regressions if relevant. No live driver replacement, module
+  loading, clock changes, security bypasses or stock-driver blacklisting.
+
+### 5. Graphite Recovery System — restore-point experience
+
+- **Status:** proposed UX and automation extension of
+  [Btrfs Safe Change & Rollback](ideas/btrfs-safe-change-rollback/README.md)
+  and [Disaster Recovery Drill Automation](ideas/disaster-recovery-drill-automation/README.md),
+  not a separate operational recovery project.
+- **MVP:** inventory existing snapshots and independent backups read-only;
+  evaluate Snapper, Btrfs Assistant and Timeshift before building a frontend.
+  Design explicit before/after points for risky DNF and driver changes,
+  retention and free-space checks, user-readable history, and a fail-closed
+  manual rollback procedure. Separate root and home recovery scope.
+- **Recovery boundary:** Btrfs snapshots on the same disk are not independent
+  backups. Separate boot and EFI partitions need coordinated preservation;
+  retain matching kernel/initramfs/module state. Independent encrypted
+  backups and recovery media are complementary. Test a disposable VM
+  failure/restore cycle before automating transactions or considering
+  GRUB snapshot boot integration. A successful snapshot alone is not
+  proof of a bootable rollback.
+- **Owner and gate:** Fedora [recovery #32](https://github.com/wojko6/fedora-workstation-setup/issues/32)
+  owns operational restore; Fedora 45/KDE clean-room recovery remains HOLD.
+  Proposed safety prerequisite for risky driver experiments, not approval
+  to install tooling or change bootloader/snapshot policy.
+
+All five entries are research or extension proposals. Existing OpenXplorer and
+Dubbing Studio work stays in its implementation scope. No additional heavy
+project is activated by this capture.
+
 ## 2026-11-30 maintenance review — current priority, not deployment approval
 
 - **Active delivery priority:** OpenXplorer/Graphite KDE integration in the Fedora project. [Draft PR #77](https://github.com/wojko6/fedora-workstation-setup/pull/77) records GF.03B.8 accepted LAB baseline (8/8 operator GUI), GF.04A read-only audit and GF.04B packaging 17/17 with stubs. GF.04C real private D-Bus NOT_STARTED. GF.04D VM, GF.04E coexistence, and individually gated switch/rollback qualification follow. Production migration remains after GTK4/Motion and final optimization. Qt pilot deferred; no new implementation repository.
