@@ -35,13 +35,15 @@ promotion into an implementation repository
 Keep at most **one or two implementation-heavy projects active at the same
 time**. New ideas can be captured here without becoming immediate work.
 
+**2026-11-30:** [current maintenance review](BACKLOG.md#2026-11-30-maintenance-review--current-priority-not-deployment-approval) prioritizes completion of OpenXplorer KDE integration and existing recovery/security work. GF.04B is staging only; GF.04C remains next. Software Center stays a concept; no new implementation authorization.
+
 **2026-11-26:** [backlog source-state refresh](BACKLOG.md) records Fedora #31/#70 as an unmerged candidate with successful isolated CI; no deployment or new project authorization.
 
 **2026-11-24 backlog review (historical):** see the [proposed prioritization](BACKLOG.md#2026-11-24-review--proposed-prioritization-not-activation). Graphite/KDE and a shared workstation-management architecture are candidate directions; existing operational owners, acceptance criteria and HOLD gates remain unchanged. Fedora office-suite fork #49 is closed NOT PLANNED.
 
-## Suggested execution path
+## Historical suggested network-lab execution path
 
-The current preferred sequence is:
+The following sequence is retained for later network-lab work; it does not override the current priority above:
 
 1. **LAN / Wi-Fi Performance & Latency Benchmark Lab**
    - the Acer MT7922 HE80/HE160 throughput investigation and independent Android
