@@ -35,6 +35,8 @@ promotion into an implementation repository
 Keep at most **one or two implementation-heavy projects active at the same
 time**. New ideas can be captured here without becoming immediate work.
 
+**2026-12-01:** [AI, GPU research and recovery idea capture](BACKLOG.md#2026-12-01-idea-capture--ai-gpu-research-and-recovery-not-activation) records five deferred research directions: supervised Graphite Desktop Agent, reusable local-model qualification, dubbing translation review, nvdriver evaluation and recovery-point UX. Existing priorities and deployment HOLD gates remain unchanged.
+
 **2026-11-30:** [current maintenance review](BACKLOG.md#2026-11-30-maintenance-review--current-priority-not-deployment-approval) prioritizes completion of OpenXplorer KDE integration and existing recovery/security work. GF.04B is staging only; GF.04C remains next. Software Center stays a concept; no new implementation authorization.
 
 **2026-11-26:** [backlog source-state refresh](BACKLOG.md) records Fedora #31/#70 as an unmerged candidate with successful isolated CI; no deployment or new project authorization.
