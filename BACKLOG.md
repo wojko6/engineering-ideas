@@ -11,8 +11,8 @@ time.
 
 ## 2026-12-01 idea capture — AI, GPU research and recovery (not activation)
 
-Five research directions from the December 1 discussions. These are additions
-to the incubator, not five new implementation projects. Preserve the November
+Six research directions from the December 1 discussions. These are additions
+to the incubator, not six new implementation projects. Preserve the November
 30 delivery priorities and the one-or-two-heavy-project limit. No new spending,
 system changes, downloads, driver installation or production promotion are
 authorized here.
@@ -130,7 +130,41 @@ authorized here.
   Proposed safety prerequisite for risky driver experiments, not approval
   to install tooling or change bootloader/snapshot policy.
 
-All five entries are research or extension proposals. Existing OpenXplorer and
+### 6. NectarLink — Fedora/Android continuity and agent integration
+
+- **Status:** parked / upstream candidate for controlled evaluation, not an
+  installed or accepted replacement for KDE Connect.
+- **Candidate:** [thtbee/nectarlink](https://github.com/thtbee/nectarlink);
+  [v0.1.6](https://github.com/thtbee/nectarlink/releases/tag/v0.1.6), published
+  December 1, 2026. Upstream declares Fedora-compatible RPM and AppImage,
+  Android support, Polish localization, Qt Quick/Rust desktop UI, file and
+  clipboard transfer, notifications, screen mirroring and optional Tailscale
+  connectivity. Platform-specific capabilities require local qualification.
+- **MVP:** inspect pinned release provenance, checksums, packaging and
+  dependencies before a separately approved isolated desktop/Android test.
+  Start with synthetic files and minimal permissions; compare pairing,
+  local transfer, disconnect/reconnect, revocation and resource use with
+  KDE Connect and existing tools. Keep existing applications unchanged.
+- **Agent research:** [documented MCP, CLI and local HTTP interfaces](https://github.com/thtbee/nectarlink/blob/main/docs/agents/README.md)
+  could provide a future adapter for Graphite Desktop Agent/Bonsai. Start
+  with read-only synthetic device status, scoped permissions and bounded
+  calls; verify denial, confirmation, revocation and untrusted-content
+  handling independently. Do not equate an agent token with a sandbox.
+- **Security boundary:** review the [upstream security model](https://github.com/thtbee/nectarlink/blob/main/docs/technical/security-model.md).
+  QUIC/TLS and per-device controls are upstream claims, not local audit
+  findings. Linux identity keys rely on file permissions; inspect at-rest
+  protection, default feature permissions, optional telemetry, update
+  behavior, relay paths and firewall changes. No real messages, contacts,
+  clipboard secrets or personal files in initial tests. No Play Protect
+  bypass, elevated Android debugging, remote commands, input control,
+  PAM changes or automatic installer execution authorized by this entry.
+- **Promotion gate:** verified packaging, minimal network exposure,
+  reproducible functionality on Fedora/KDE Wayland and Android, independent
+  permission-boundary tests and explicit approval before enabling any
+  sensitive capability or agent integration. No separate fork or paid
+  service required for the proposed evaluation.
+
+All six entries are research or extension proposals. Existing OpenXplorer and
 Dubbing Studio work stays in its implementation scope. No additional heavy
 project is activated by this capture.
 
