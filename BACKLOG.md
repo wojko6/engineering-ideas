@@ -9,6 +9,19 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-04 idea capture — ArtCraft upstream contribution evaluation
+
+**Status:** parked / already installed on the Fedora workstation according to the operator; installed versions, packaging, licenses, runtime behavior and upstream contribution rules are not yet independently verified. This is a contribution-oriented evaluation, not a revival of the cancelled custom office-suite fork proposal or a new implementation project.
+
+**Candidates:** WordCraft, PDFCraft and PhotoCraft. Motivation: [community review video](https://www.youtube.com/watch?v=rSidH_Nvegk); its issue counts and readiness estimates are third-party observations, not local validation.
+
+- **AC.01 — read-only inventory:** identify installed builds, versions, package origins, official upstream repositories, licenses, contribution guidelines, existing Polish catalogs and relevant open issues/PRs. Check whether upstream accepts AI-assisted contributions before preparing any submission.
+- **AC.02 — localization:** prioritize WordCraft (Polish UI, terminology, spell-check and diacritics) and PDFCraft (UI and availability of Polish OCR); PhotoCraft later (UI terminology, menus and tools). Compare existing catalogs against source keys and avoid duplicating active upstream work.
+- **AC.03 — bounded Fedora/KDE Wayland tests:** use synthetic documents, PDFs and images only. Check tables, headers/footers and DOCX round-trip in WordCraft; page operations, forms, Polish OCR and PDF export in PDFCraft; layers, selections, masks and saving in PhotoCraft. Record exact versions, reproducible steps, expected/actual behavior and PASS/FAIL/NOT_TESTED. Compare launch time, memory, CPU/GPU usage and stability only under documented conditions.
+- **AC.04 — upstream gate:** select small reproducible findings, respect each project's preferred translation workflow, obtain operator review, and submit only permitted, independently validated changes. No accepted upstream contribution is claimed until maintainers actually accept it.
+
+Existing installations remove the need for a new installation phase, but do not establish readiness or compatibility. No upgrades, system changes, personal documents, public bug reports, forks or production migration are authorized by this capture. Preserve current OpenXplorer and other active priorities and the one-or-two-heavy-project limit.
+
 ## 2026-12-01 idea capture — AI, GPU research and recovery (not activation)
 
 Six research directions from the December 1 discussions. These are additions
