@@ -9,6 +9,33 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-06 checkpoint — T3 Code local-agent pilot (bounded validation)
+
+**Status:** completed laboratory pilot; functional qualification PASS_LIMITED,
+production deployment HOLD. This supersedes the parked status of the T3
+concept below for the completed pilot only.
+
+- Architecture: T3 Code 0.1.14 → OpenCode 2.4.5 → local llama.cpp API →
+  Qwen3.5 9B Q4_K_M, 16K context, RTX 3060 Laptop 6 GB.
+- Operator-reported functional qualification: 10/10 categories on a small
+  synthetic project, including file reading, code analysis and editing,
+  test execution, regression repair and read-only Git analysis.
+  Independent operator tests: 8/8; injected regression changed 6/8 to 8/8
+  after agent repair, with exact baseline restoration.
+- Final controlled cleanup and evidence manifests passed; 204/204 manifest
+  entries across the broader local AI lab, not necessarily unique files.
+  Raw evidence remains with the local implementation lab.
+- Package integrity matched release metadata; this is not independent
+  binary-signature verification. Functional trials were not fully
+  system-isolated; external network inactivity, production permission
+  boundaries, large-repository reliability and general Codex equivalence
+  remain unverified.
+- Prefer T3 Code as the experimental client; defer a custom GUI. Keep
+  model selection provisional and general-assistant capabilities separate.
+  No production migration, remote access or expanded agent authority
+  is approved. Independent audit PENDING; deployment and production
+  security HOLD. Existing project priorities remain unchanged.
+
 ## 2026-12-05 idea capture — T3 Code as a unified AI-agent workspace (not activation)
 
 **Status:** concept / parked. Evaluate [T3 Code](https://t3.codes/) as a possible unified workspace for existing coding agents and, separately, a client integration for Graphite AI Assistant. This is not a migration decision or a new implementation project.
