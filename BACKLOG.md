@@ -9,6 +9,24 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-06 idea capture — GAA.05: Magnitude inference backend (not activation)
+
+**Status:** parked / candidate for a separately approved laboratory comparison. Retain the qualified llama.cpp baseline and existing T3 Code, OpenCode and WordCraft MCP workflows. This is not a new implementation project or a backend migration.
+
+- Upstream: [Magnitude](https://github.com/magnitudedev/magnitude), Apache-2.0; [CLI 0.3.19](https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.19), published December 6, 2026. Release notes include VRAM exhaustion and bounded graph-cache fixes. Upstream describes GPU/RAM/SSD expert streaming for sparse MoE, hardware-specific kernel tuning, speculative decoding and shared prefix caches. Performance and resource benefits on the target laptop remain unverified.
+- [Hardware](https://github.com/magnitudedev/magnitude/blob/main/docs/hardware.mdx), [models](https://github.com/magnitudedev/magnitude/blob/main/docs/models.mdx), [Linux](https://github.com/magnitudedev/magnitude/blob/main/docs/installation/linux.mdx), [OpenCode](https://github.com/magnitudedev/magnitude/blob/main/docs/integrations/opencode.mdx) and [API](https://github.com/magnitudedev/magnitude/blob/main/docs/api/overview.mdx): documented Ampere CUDA support, RPM and headless CLI, in-place discovery of supported GGUF files, OpenAI-compatible inference and OpenCode v2 integration. Documented context floor of 32K may constrain a 6 GB VRAM / 16 GB RAM laptop. Automatic connection can change OpenCode configuration; prefer a separate manually scoped test configuration. CLI auto-update and model/drafter downloads must be controlled.
+
+### Proposed GAA.05 qualification (separate approval required)
+
+- **A — provenance:** pin release artifacts, verify SHA-256, inspect dependencies, licensing and update behavior; no system RPM installation during screening.
+- **B — inventory:** hardware probe, supported families and discovery of existing GGUFs without copying or downloading models. Verify exact model architecture, quantization and effective context; do not assume Qwen3.5 9B or Qwen4 35B-A3B compatibility.
+- **C — dense baseline:** compare the existing Qwen3.5 9B reference GGUF with llama.cpp using frozen prompts, identical supported context, quantization, generation settings and tool budgets. If context or other settings cannot be matched, label the comparison non-equivalent and retain separate results.
+- **D — MoE comparison:** only if compatible existing weights are available, compare Qwen4 35B-A3B with Strata. Its existing proprietary-format model files are not assumed reusable. No additional large model download authorized.
+- **E — agent compatibility:** isolated synthetic OpenCode v2/T3 Code and WordCraft MCP tests; validate tool arguments, structured results, independent artifact checks, access boundaries and failure handling. Do not overwrite the qualified project configuration.
+- **F — resource and closure:** sequential runs; measure cold/warm first-token latency, prefill/decode speed, RAM, VRAM, swap, memory PSI, disk I/O, responsiveness, and cleanup. Use predefined resource stop conditions and preserve failures. Record speculative decoding separately and distinguish engine estimates from measured results.
+
+**Promotion gate:** repeatable measured improvement without quality, security or resource regressions; independent review and clean rollback. Local-only access, no expanded permissions, no new spending, no system changes, no automatic integration or production deployment authorized by this capture. Existing priorities and the one-or-two-heavy-project limit remain in force. GAA.05=NOT_STARTED; deployment HOLD.
+
 ## 2026-12-06 checkpoint — Graphite Local AI and Office integration
 
 **Status:** bounded laboratory qualification; deployment HOLD.
