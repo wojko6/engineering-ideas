@@ -9,6 +9,24 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-06 checkpoint — Graphite Local AI and Office integration
+
+**Status:** bounded laboratory qualification; deployment HOLD.
+
+- One-click KDE launcher for the local AI runtime and T3 Code, with observed automatic resource cleanup.
+- WordCraft 0.20.1 integration through OpenCode 2.4.5 and MCP.
+- Validated DOCX creation, text formatting, paragraphs, tables, document inspection, targeted editing and PDF export.
+- Six out of six tested MCP file-access boundary checks passed.
+- Targeted table modification preserved all 11 unaffected cells and the inspected document structure and styles.
+- PDF export preserved all 12 table cells.
+- Office evidence manifest: 56/56 entries verified; 260 verified manifest entries across successive local AI laboratory stages, not necessarily unique files.
+
+**Limitations:** tool invocation loops, incorrect generated table data, instruction violations and false success reporting were observed. Some successful tasks required operator intervention. Model autonomy remains PARTIAL.
+
+**Proposed next steps:** reusable office procedures, deterministic tool routing, loop prevention and independent result validation. Prefer existing interfaces over custom GUI development.
+
+Independent audit PENDING. Production security and deployment HOLD. No expanded permissions or production migration approved.
+
 ## 2026-12-06 checkpoint — T3 Code local-agent pilot (bounded validation)
 
 **Status:** completed laboratory pilot; functional qualification PASS_LIMITED,
