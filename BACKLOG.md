@@ -9,6 +9,118 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-07 checkpoint — Local agent architecture and supervised document operations
+
+**Status:** bounded laboratory qualification. Supervised document operations validated within the tested scope. Autonomous document editing failed qualification. Production deployment HOLD.
+
+### Component responsibilities
+
+- T3 Code and ORCA serve as alternative agent clients.
+- OpenCode provides agent execution, context management and tool orchestration.
+- llama.cpp provides local model inference.
+- Standard and fast inference profiles share the same inference server and model. They do not represent independent agents or models.
+- WordCraft provides document operations through CLI and MCP.
+- Graphite Document Adapter (GDA) is a separately qualified deterministic control layer under development, not an approved production integration.
+
+### Operator-reported laboratory results
+
+- Read-only document inspection, deterministic CLI editing and direct MCP editing passed within the tested scope.
+- Guided document editing in thinking mode passed.
+- Original document integrity was preserved.
+- A dedicated document agent substantially reduced initial context consumption and exposed a smaller tool catalog.
+- The non-thinking inference profile passed its runtime checks and improved response times in individual trials.
+- Fast guided editing remained PARTIAL. Successful document validation did not establish exact output equivalence.
+- Autonomous document editing failed qualification, including a resource-exhaustion event. Runtime recovery passed.
+- Long-running stability, multi-agent operation and comprehensive runtime permission isolation remain unqualified.
+
+These are operator-reported laboratory observations, not an independent security audit or generalized performance benchmark.
+
+### Deterministic document architecture
+
+Continue qualification of the Graphite Document Adapter with explicit operation validation, source protection, restricted filesystem access, independent output verification, bounded retries and fail-closed behavior.
+
+The language model must not be the sole authority for declaring operation success or granting permissions.
+
+### Security and promotion gates
+
+- Supervised document operations: PASS_LIMITED.
+- General model autonomy: PARTIAL.
+- Autonomous document editing: FAIL.
+- Runtime permission isolation: PARTIAL.
+- Independent audit: PENDING.
+- DOCUMENT_EDIT_GATE: HOLD.
+- IMPLEMENTATION_GATE: HOLD.
+- PRODUCTION_GATE: HOLD.
+- Production security: HOLD.
+- Deployment: HOLD.
+
+Raw evidence, private configuration and detailed diagnostic records remain in the private laboratory.
+
+No production migration, remote access, expanded permissions, autonomous deployment or backend replacement is authorized by this checkpoint. Existing project priorities and laboratory qualification requirements remain unchanged.
+
+## 2026-12-06 idea capture — GAA.05: Magnitude inference backend (not activation)
+
+**Status:** parked / candidate for a separately approved laboratory comparison. Retain the qualified llama.cpp baseline and existing T3 Code, OpenCode and WordCraft MCP workflows. This is not a new implementation project or a backend migration.
+
+- Upstream: [Magnitude](https://github.com/magnitudedev/magnitude), Apache-2.0; [CLI 0.3.19](https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev%2Fcli%400.3.19), published December 6, 2026. Release notes include VRAM exhaustion and bounded graph-cache fixes. Upstream describes GPU/RAM/SSD expert streaming for sparse MoE, hardware-specific kernel tuning, speculative decoding and shared prefix caches. Performance and resource benefits on the target laptop remain unverified.
+- [Hardware](https://github.com/magnitudedev/magnitude/blob/main/docs/hardware.mdx), [models](https://github.com/magnitudedev/magnitude/blob/main/docs/models.mdx), [Linux](https://github.com/magnitudedev/magnitude/blob/main/docs/installation/linux.mdx), [OpenCode](https://github.com/magnitudedev/magnitude/blob/main/docs/integrations/opencode.mdx) and [API](https://github.com/magnitudedev/magnitude/blob/main/docs/api/overview.mdx): documented Ampere CUDA support, RPM and headless CLI, in-place discovery of supported GGUF files, OpenAI-compatible inference and OpenCode v2 integration. Documented context floor of 32K may constrain a 6 GB VRAM / 16 GB RAM laptop. Automatic connection can change OpenCode configuration; prefer a separate manually scoped test configuration. CLI auto-update and model/drafter downloads must be controlled.
+
+### Proposed GAA.05 qualification (separate approval required)
+
+- **A — provenance:** pin release artifacts, verify SHA-256, inspect dependencies, licensing and update behavior; no system RPM installation during screening.
+- **B — inventory:** hardware probe, supported families and discovery of existing GGUFs without copying or downloading models. Verify exact model architecture, quantization and effective context; do not assume Qwen3.5 9B or Qwen4 35B-A3B compatibility.
+- **C — dense baseline:** compare the existing Qwen3.5 9B reference GGUF with llama.cpp using frozen prompts, identical supported context, quantization, generation settings and tool budgets. If context or other settings cannot be matched, label the comparison non-equivalent and retain separate results.
+- **D — MoE comparison:** only if compatible existing weights are available, compare Qwen4 35B-A3B with Strata. Its existing proprietary-format model files are not assumed reusable. No additional large model download authorized.
+- **E — agent compatibility:** isolated synthetic OpenCode v2/T3 Code and WordCraft MCP tests; validate tool arguments, structured results, independent artifact checks, access boundaries and failure handling. Do not overwrite the qualified project configuration.
+- **F — resource and closure:** sequential runs; measure cold/warm first-token latency, prefill/decode speed, RAM, VRAM, swap, memory PSI, disk I/O, responsiveness, and cleanup. Use predefined resource stop conditions and preserve failures. Record speculative decoding separately and distinguish engine estimates from measured results.
+
+**Promotion gate:** repeatable measured improvement without quality, security or resource regressions; independent review and clean rollback. Local-only access, no expanded permissions, no new spending, no system changes, no automatic integration or production deployment authorized by this capture. Existing priorities and the one-or-two-heavy-project limit remain in force. GAA.05=NOT_STARTED; deployment HOLD.
+
+## 2026-12-06 checkpoint — Graphite Local AI and Office integration
+
+**Status:** bounded laboratory qualification; deployment HOLD.
+
+- One-click KDE launcher for the local AI runtime and T3 Code, with observed automatic resource cleanup.
+- WordCraft 0.20.1 integration through OpenCode 2.4.5 and MCP.
+- Validated DOCX creation, text formatting, paragraphs, tables, document inspection, targeted editing and PDF export.
+- Six out of six tested MCP file-access boundary checks passed.
+- Targeted table modification preserved all 11 unaffected cells and the inspected document structure and styles.
+- PDF export preserved all 12 table cells.
+- Office evidence manifest: 56/56 entries verified; 260 verified manifest entries across successive local AI laboratory stages, not necessarily unique files.
+
+**Limitations:** tool invocation loops, incorrect generated table data, instruction violations and false success reporting were observed. Some successful tasks required operator intervention. Model autonomy remains PARTIAL.
+
+**Proposed next steps:** reusable office procedures, deterministic tool routing, loop prevention and independent result validation. Prefer existing interfaces over custom GUI development.
+
+Independent audit PENDING. Production security and deployment HOLD. No expanded permissions or production migration approved.
+
+## 2026-12-06 checkpoint — T3 Code local-agent pilot (bounded validation)
+
+**Status:** completed laboratory pilot; functional qualification PASS_LIMITED,
+production deployment HOLD. This supersedes the parked status of the T3
+concept below for the completed pilot only.
+
+- Architecture: T3 Code 0.1.14 → OpenCode 2.4.5 → local llama.cpp API →
+  Qwen3.5 9B Q4_K_M, 16K context, RTX 3060 Laptop 6 GB.
+- Operator-reported functional qualification: 10/10 categories on a small
+  synthetic project, including file reading, code analysis and editing,
+  test execution, regression repair and read-only Git analysis.
+  Independent operator tests: 8/8; injected regression changed 6/8 to 8/8
+  after agent repair, with exact baseline restoration.
+- Final controlled cleanup and evidence manifests passed; 204/204 manifest
+  entries across the broader local AI lab, not necessarily unique files.
+  Raw evidence remains with the local implementation lab.
+- Package integrity matched release metadata; this is not independent
+  binary-signature verification. Functional trials were not fully
+  system-isolated; external network inactivity, production permission
+  boundaries, large-repository reliability and general Codex equivalence
+  remain unverified.
+- Prefer T3 Code as the experimental client; defer a custom GUI. Keep
+  model selection provisional and general-assistant capabilities separate.
+  No production migration, remote access or expanded agent authority
+  is approved. Independent audit PENDING; deployment and production
+  security HOLD. Existing project priorities remain unchanged.
+
 ## 2026-12-05 idea capture — T3 Code as a unified AI-agent workspace (not activation)
 
 **Status:** concept / parked. Evaluate [T3 Code](https://t3.codes/) as a possible unified workspace for existing coding agents and, separately, a client integration for Graphite AI Assistant. This is not a migration decision or a new implementation project.
