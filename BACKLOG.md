@@ -9,6 +9,55 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-07 checkpoint — Local agent architecture and supervised document operations
+
+**Status:** bounded laboratory qualification. Supervised document operations validated within the tested scope. Autonomous document editing failed qualification. Production deployment HOLD.
+
+### Component responsibilities
+
+- T3 Code and ORCA serve as alternative agent clients.
+- OpenCode provides agent execution, context management and tool orchestration.
+- llama.cpp provides local model inference.
+- Standard and fast inference profiles share the same inference server and model. They do not represent independent agents or models.
+- WordCraft provides document operations through CLI and MCP.
+- Graphite Document Adapter (GDA) is a separately qualified deterministic control layer under development, not an approved production integration.
+
+### Operator-reported laboratory results
+
+- Read-only document inspection, deterministic CLI editing and direct MCP editing passed within the tested scope.
+- Guided document editing in thinking mode passed.
+- Original document integrity was preserved.
+- A dedicated document agent substantially reduced initial context consumption and exposed a smaller tool catalog.
+- The non-thinking inference profile passed its runtime checks and improved response times in individual trials.
+- Fast guided editing remained PARTIAL. Successful document validation did not establish exact output equivalence.
+- Autonomous document editing failed qualification, including a resource-exhaustion event. Runtime recovery passed.
+- Long-running stability, multi-agent operation and comprehensive runtime permission isolation remain unqualified.
+
+These are operator-reported laboratory observations, not an independent security audit or generalized performance benchmark.
+
+### Deterministic document architecture
+
+Continue qualification of the Graphite Document Adapter with explicit operation validation, source protection, restricted filesystem access, independent output verification, bounded retries and fail-closed behavior.
+
+The language model must not be the sole authority for declaring operation success or granting permissions.
+
+### Security and promotion gates
+
+- Supervised document operations: PASS_LIMITED.
+- General model autonomy: PARTIAL.
+- Autonomous document editing: FAIL.
+- Runtime permission isolation: PARTIAL.
+- Independent audit: PENDING.
+- DOCUMENT_EDIT_GATE: HOLD.
+- IMPLEMENTATION_GATE: HOLD.
+- PRODUCTION_GATE: HOLD.
+- Production security: HOLD.
+- Deployment: HOLD.
+
+Raw evidence, private configuration and detailed diagnostic records remain in the private laboratory.
+
+No production migration, remote access, expanded permissions, autonomous deployment or backend replacement is authorized by this checkpoint. Existing project priorities and laboratory qualification requirements remain unchanged.
+
 ## 2026-12-06 idea capture — GAA.05: Magnitude inference backend (not activation)
 
 **Status:** parked / candidate for a separately approved laboratory comparison. Retain the qualified llama.cpp baseline and existing T3 Code, OpenCode and WordCraft MCP workflows. This is not a new implementation project or a backend migration.
