@@ -9,6 +9,28 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
+## 2026-12-08 project status reconciliation
+
+| Project | Current status | Evidence or next checkpoint |
+| --- | --- | --- |
+| OpenXplorer 2.0.29 Fedora r3 | **Maintenance** | Bounded local deployment and directory-handler migration accepted. Wider deployment remains on hold. [Fedora project status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md) |
+| Graphite Resume Studio 1.0 | **Maintenance** | Version 1.0.0 tagged and local acceptance recorded. |
+| Graphite Desktop | **Deferred by operator** | Pause cross-toolkit visual unification. Revisit when the operator decides to resume. |
+| Graphite Finder | **Discontinued** | Superseded by OpenXplorer. [Fedora checkpoint](https://github.com/wojko6/fedora-workstation-setup/blob/main/docs/WORKLOG-2026-12-07.md) |
+| Fedora App Update Hub | **Lab / deployment on hold** | Read-only preflight completed. Next checkpoint is an isolated install, start and rollback rehearsal. |
+| RouterCloud | **Open engineering work** | [Backend security and stability #235](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/issues/235) and [Android sync integrity #4](https://github.com/wojko6/routercloud-android/issues/4) remain open. |
+| Fedora Disaster Recovery | **Open / restore on hold** | [#32](https://github.com/wojko6/fedora-workstation-setup/issues/32) tracks the controlled restore. Installer preflight [PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) remains an unmerged draft. |
+| ASUS Edge Gateway | **Open recovery and security work** | [Recovery #129](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/issues/129) remains open. The defensive audit is at the planning stage. |
+| Homelab Control Center | **Source integrated / pilot pending** | Optional Fedora-only V0.4 source merged in [PR #318](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/pull/318). [Pilot #314](https://github.com/wojko6/Advanced-ASUS-Edge-Gateway-ZTNA-Infrastructure/issues/314) remains open. |
+| NectarLink | **Evaluation candidate** | [Upstream v0.1.6](https://github.com/thtbee/nectarlink/releases/tag/v0.1.6) is available. Local qualification remains pending. |
+| Local AI and agents | **Supervised lab qualification** | The December 7 checkpoint below records the bounded tests. Production remains on hold. |
+
+Graphite Dubbing Studio and NET-002 retain their prior planning status pending
+confirmation from their owning sources. The November 30 review below is a
+historical snapshot. Its OpenXplorer priority was superseded by the December 7
+local acceptance. [Fedora PR #77](https://github.com/wojko6/fedora-workstation-setup/pull/77)
+was merged on December 1 as a documentation checkpoint.
+
 ## 2026-12-07 checkpoint — Local agent architecture and supervised document operations
 
 **Status:** bounded laboratory qualification. Supervised document operations validated within the tested scope. Autonomous document editing failed qualification. Production deployment HOLD.
