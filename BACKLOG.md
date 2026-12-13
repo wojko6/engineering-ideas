@@ -9,7 +9,19 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
-## 2026-12-08 project status reconciliation
+## 2026-12-13 project status reconciliation
+
+| Project | Current status | Boundary |
+| --- | --- | --- |
+| OpenXplorer Fedora R4.2 | **Maintenance** | Local installation and bounded context-menu acceptance confirmed. No general deployment or R4.2 rollback qualification. [Fedora status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md) |
+| Graphite Resume Studio 1.0 | **Maintenance for the released baseline; candidate qualification ongoing** | No new candidate deployment or publication approved. |
+| Graphite Desktop / Graphite Finder | **Deferred / discontinued respectively** | No resumption authorized. |
+| RouterCloud | **Paused; open issues retained** | Backend #235 and Android #4 remain open; no deployment promotion. |
+| Graphite Local AI | **Paused** | Existing implementation and qualification HOLD. |
+
+The December 8 table below remains a dated snapshot for historical decisions and unaffected project items. This update does not activate new projects.
+
+## 2026-12-08 historical project status reconciliation
 
 | Project | Current status | Evidence or next checkpoint |
 | --- | --- | --- |
