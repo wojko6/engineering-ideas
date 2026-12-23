@@ -35,9 +35,11 @@ promotion into an implementation repository
 Keep at most **one or two implementation-heavy projects active at the same
 time**. New ideas can be captured here without becoming immediate work.
 
-**2026-12-01:** [AI, GPU research and recovery idea capture](BACKLOG.md#2026-12-01-idea-capture--ai-gpu-research-and-recovery-not-activation) records six deferred research directions: supervised Graphite Desktop Agent, reusable local-model qualification, dubbing translation review, nvdriver evaluation, recovery-point UX and NectarLink Fedora/Android continuity with agent integration. Existing priorities and deployment HOLD gates remain unchanged.
+**2026-12-23 portfolio reconciliation:** OpenXplorer Fedora R5 is recorded in maintenance, Graphite Resume Studio 1.0 remains in maintenance, Graphite Desktop is deferred, Finder is discontinued, and RouterCloud/local AI remain paused. Since 21 December, at most two implementation-heavy workstreams are active, tracked in their owning project records. No incubator item is activated by this update; earlier prioritization is historical. [Current backlog](BACKLOG.md#2026-12-23-portfolio-reconciliation).
 
-**2026-11-30:** [current maintenance review](BACKLOG.md#2026-11-30-maintenance-review--current-priority-not-deployment-approval) prioritizes completion of OpenXplorer KDE integration and existing recovery/security work. GF.04B is staging only; GF.04C remains next. Software Center stays a concept; no new implementation authorization.
+**2026-12-01 (historical):** [AI, GPU research and recovery idea capture](BACKLOG.md#2026-12-01-idea-capture--ai-gpu-research-and-recovery-not-activation) records six deferred research directions: supervised Graphite Desktop Agent, reusable local-model qualification, dubbing translation review, nvdriver evaluation, recovery-point UX and NectarLink Fedora/Android continuity with agent integration. Existing priorities and deployment HOLD gates remain unchanged.
+
+**2026-11-30 (historical):** [maintenance review](BACKLOG.md#2026-11-30-maintenance-review--current-priority-not-deployment-approval) prioritizes completion of OpenXplorer KDE integration and existing recovery/security work. GF.04B was staging only; GF.04C was the next proposed step at that checkpoint. Software Center stays a concept; no new implementation authorization.
 
 **2026-11-26:** [backlog source-state refresh](BACKLOG.md) records Fedora #31/#70 as an unmerged candidate with successful isolated CI; no deployment or new project authorization.
 

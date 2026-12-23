@@ -9,7 +9,11 @@ time.
 
 **2026-11-26 source-only reconciliation:** Fedora installer preflight [#31](https://github.com/wojko6/fedora-workstation-setup/issues/31) is no longer just a candidate coding task: [Draft PR #70](https://github.com/wojko6/fedora-workstation-setup/pull/70) exists, remains unmerged, and its exact HEAD `3340d9fd` has a [successful static CI run](https://github.com/wojko6/fedora-workstation-setup/actions/runs/45628171780). This is isolated implementation evidence, not physical restore acceptance. Graphite/KDE stays within the Fedora implementation repository; no duplicate implementation project or change to Fedora 45/KDE restore HOLD. Offline macOS/XNU research [Draft PR #7](https://github.com/wojko6/engineering-ideas/pull/7) remains parked, unmerged, with no boot or deployment approval. Earlier Nov 24 prioritization below remains historical; the one-or-two-heavy-project rule still applies.
 
-## 2026-12-13 project status reconciliation
+## 2026-12-23 portfolio reconciliation
+
+The 21 December decision limits active implementation to two existing workstreams, tracked in their owning projects rather than activated from this backlog. OpenXplorer Fedora R5 is the recorded local maintenance baseline; general deployment and rollback qualification remain HOLD/NOT_TESTED. Graphite Resume Studio 1.0 remains in maintenance, Graphite Desktop deferred, Graphite Finder discontinued, RouterCloud and local AI paused. See the [Fedora workstation status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md). The XNU offline research [#7](https://github.com/wojko6/engineering-ideas/pull/7) is merged documentation/research, not approval for boot or implementation. No new project activation or qualification; subsequent changes require a separate user decision.
+
+## 2026-12-13 historical project status reconciliation
 
 | Project | Current status | Boundary |
 | --- | --- | --- |
