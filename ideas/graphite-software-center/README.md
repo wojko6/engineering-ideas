@@ -9,8 +9,8 @@ channels. It is difficult to see all installed versions, distinguish a new
 upstream release from an installable distribution update, or select an older
 driver version and prevent an unwanted upgrade through one GUI.
 
-Provide a single Graphite-style software inventory and version-management
-surface. Automatically discover and notify about updates, but **never install,
+Provide one Graphite-style interface for software inventory and version
+management. Automatically discover and notify about updates, but **never install,
 download update payloads, remove, downgrade or change version locks without
 explicit user authorization**. Automatic metadata refresh and checks are
 allowed; an offline or failed check must not be presented as "up to date".

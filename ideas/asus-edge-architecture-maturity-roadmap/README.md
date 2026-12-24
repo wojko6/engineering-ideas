@@ -6,7 +6,7 @@
 
 Take the existing ASUS TUF-AX5400 security-edge project from a feature-rich,
 well-evidenced home/SMB lab toward a more mature network-engineering design
-without pretending that a 512 MiB consumer router is an enterprise firewall.
+while respecting the limits of a consumer router with 512 MiB of RAM.
 
 The emphasis is no longer "add more services". The next stage is to improve:
 

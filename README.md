@@ -1,7 +1,7 @@
 # Engineering Ideas
 
-Public engineering incubator for technical concepts that are not yet mature
-enough to deserve their own implementation repository.
+Public engineering incubator for technical concepts that are not yet ready
+for a dedicated implementation repository.
 
 The purpose of this repository is to preserve architecture decisions, bounded
 MVPs, open questions, validation plans and promotion criteria before active

@@ -6,7 +6,7 @@
 
 ## Goal
 
-Create a system-wide tab/grouping experience in GNOME so independent
+Add system-wide window grouping and shared tabs to GNOME so independent
 application windows can be collected into a single logical set and switched
 through a shared tab bar.
 

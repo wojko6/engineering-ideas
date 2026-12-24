@@ -11,7 +11,7 @@ time.
 
 ## 2026-12-23 portfolio reconciliation
 
-The 21 December decision limits active implementation to two existing workstreams, tracked in their owning projects rather than activated from this backlog. OpenXplorer Fedora R5 is the recorded local maintenance baseline; general deployment and rollback qualification remain HOLD/NOT_TESTED. Graphite Resume Studio 1.0 remains in maintenance, Graphite Desktop deferred, Graphite Finder discontinued, RouterCloud and local AI paused. See the [Fedora workstation status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md). The XNU offline research [#7](https://github.com/wojko6/engineering-ideas/pull/7) is merged documentation/research, not approval for boot or implementation. No new project activation or qualification; subsequent changes require a separate user decision.
+The 21 December decision limits active implementation to two existing workstreams, tracked in their respective project repositories. This backlog does not activate new projects. OpenXplorer Fedora R5 is the recorded local maintenance baseline; general deployment and rollback qualification remain HOLD/NOT_TESTED. Graphite Resume Studio 1.0 remains in maintenance, Graphite Desktop deferred, Graphite Finder discontinued, RouterCloud and local AI paused. See the [Fedora workstation status](https://github.com/wojko6/fedora-workstation-setup/blob/main/PROJECT-STATUS.md). The XNU offline research [#7](https://github.com/wojko6/engineering-ideas/pull/7) is merged documentation/research, not approval for boot or implementation. No new project activation or qualification; subsequent changes require a separate user decision.
 
 ## 2026-12-13 historical project status reconciliation
 
